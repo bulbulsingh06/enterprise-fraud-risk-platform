@@ -186,7 +186,7 @@ The following preprocessing activities were performed:
 
 ---
 
-## roject Walkthrough Video
+## Project Walkthrough Video
 
 A complete end-to-end video explanation of the project is available below:
 

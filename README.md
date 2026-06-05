@@ -2,30 +2,26 @@
 
 ## Overview
 
-The Enterprise Financial Risk & Fraud Intelligence Platform is an end-to-end Data Analytics and Business Intelligence project designed to analyze customer credit risk, loan performance, fraud activity, and portfolio exposure using Python, Power BI, DAX, and ETL processes.
+This project presents an end-to-end Financial Risk & Fraud Analytics solution built using Python, SQL, and Power BI. The platform integrates multiple financial datasets to analyze customer credit behavior, repayment performance, default risk, fraud patterns, and portfolio exposure.
 
-This project transforms raw financial data into actionable business insights through data cleaning, preprocessing, data modeling, KPI development, AI-driven analytics, and interactive dashboards.
+The objective is to help financial institutions make data-driven lending decisions, identify high-risk customers, monitor fraud activity, and improve portfolio management.
 
 ---
 
 ## Business Objective
 
-The primary objective of this project is to:
+The project aims to:
 
 * Identify high-risk customers and potential defaulters
 * Analyze customer credit exposure
 * Monitor loan repayment performance
-* Detect fraud patterns and suspicious transactions
+* Detect fraud indicators and suspicious transactions
 * Support risk-based lending decisions
 * Deliver executive-level business insights
 
 ---
 
-## Data Source
-
-The project utilizes the Home Credit Risk Assessment Dataset and related financial datasets.
-
-### Datasets Used
+## Datasets Used
 
 * application_train
 * bureau
@@ -40,7 +36,7 @@ The project utilizes the Home Credit Risk Assessment Dataset and related financi
 
 ## Tools & Technologies
 
-### Data Processing & ETL
+### Programming & Data Processing
 
 * Python
 * Google Colab
@@ -48,7 +44,7 @@ The project utilizes the Home Credit Risk Assessment Dataset and related financi
 * NumPy
 * Matplotlib
 
-### Business Intelligence & Analytics
+### Business Intelligence
 
 * Power BI
 * DAX
@@ -56,7 +52,7 @@ The project utilizes the Home Credit Risk Assessment Dataset and related financi
 
 ### Database
 
-* MySQL (Planned/Attempted)
+* MySQL (ETL Architecture & Querying)
 
 ---
 
@@ -64,42 +60,79 @@ The project utilizes the Home Credit Risk Assessment Dataset and related financi
 
 ### Extract
 
-Loaded raw financial datasets into Google Colab.
+Loaded raw datasets into Google Colab.
 
 ### Transform
 
 Performed:
 
-* Data quality assessment
 * Missing value treatment
 * Duplicate validation
 * Datatype correction
-* Column optimization
 * Outlier analysis
-* Data standardization
+* Data quality checks
+* Dataset optimization
 
 ### Load
 
-Exported cleaned datasets and loaded them into Power BI for visualization and reporting.
+Loaded cleaned datasets into:
+
+* Power BI
+* MySQL
 
 ---
 
-## Data Cleaning & Preprocessing
+## Data Cleaning Performed
 
-The following preprocessing activities were performed:
+### Data Quality Assessment
 
-* Missing value handling using median and categorical imputation
-* Duplicate record validation
-* Datatype correction and validation
-* Outlier detection using IQR analysis
-* Column reduction for high-null fields
-* Dataset optimization for reporting and analytics
+Performed:
+
+* Structure validation
+* Missing value identification
+* Statistical profiling
+
+### Missing Value Treatment
+
+Numerical Columns:
+
+* Median Imputation
+
+Categorical Columns:
+
+* Unknown Category Imputation
+
+### Duplicate Validation
+
+* Duplicate detection
+* Record verification
+
+### Datatype Validation
+
+Validated:
+
+* Integer columns
+* Float columns
+* Categorical columns
+
+### Outlier Analysis
+
+Conducted IQR-based analysis on:
+
+* AMT_INCOME_TOTAL
+* AMT_CREDIT
+* AMT_ANNUITY
+* AMT_GOODS_PRICE
+
+Outliers were retained because they represented genuine financial transactions rather than data-entry errors.
 
 ---
 
-## Dashboard Modules
+## Dashboard Pages
 
 ### 1. Executive Overview
+
+Provides a high-level summary of:
 
 * Total Customers
 * Total Defaulters
@@ -109,41 +142,56 @@ The following preprocessing activities were performed:
 
 ### 2. Credit Exposure Analysis
 
+Analyzes:
+
 * Credit by Education Type
 * Credit by Income Type
+* Credit Exposure Distribution
 * Customer Segmentation
-* Credit Exposure Analysis
 
 ### 3. Loan Performance & Repayment Analysis
 
-* Installment Performance
-* Payment Trends
-* Delinquency Monitoring
+Analyzes:
+
+* Installment Trends
+* Average Payments
+* Delinquency Metrics
 * Loan Portfolio Performance
 
 ### 4. Fraud Intelligence & Portfolio Summary
 
-* Fraud Detection
-* Fraud Rate Analysis
-* Portfolio Monitoring
-* Application Status Analysis
+Analyzes:
+
+* Fraud Transactions
+* Fraud Rate
+* Credit Portfolio Status
+* Previous Application Status
 
 ### 5. AI Risk Insights
 
+Utilizes:
+
 * Decomposition Tree
 * Root Cause Analysis
-* Risk Driver Identification
+* Risk Driver Investigation
 
 ### 6. Contract Type Deep Dive
 
-* Drill-Through Analysis
-* Contract-Level Investigation
+Drill-through page providing:
+
+* Contract-specific KPIs
+* Credit Analysis
+* Customer Demographics
+* Occupation Analysis
 
 ### 7. Executive Insights & Recommendations
+
+Summarizes:
 
 * Key Findings
 * Risk Assessment
 * Business Recommendations
+* Project Outcomes
 
 ---
 
@@ -154,17 +202,17 @@ The following preprocessing activities were performed:
 * Fraud Rate: 0.17%
 * Total Credit Exposure: 184B+
 * Consumer Credit contributes the highest exposure
-* Cash Loans represent the majority of contracts
-* Lower education segments demonstrate higher default tendencies
+* Cash Loans represent the majority of customer contracts
+* Lower education segments show higher default tendencies
 
 ---
 
 ## Business Recommendations
 
-* Implement AI-driven risk scoring models
 * Strengthen approval controls for high-risk applicants
 * Enhance fraud monitoring using anomaly detection
 * Improve delinquency management strategies
+* Implement proactive risk scoring models
 * Diversify portfolio exposure across customer segments
 
 ---
@@ -175,74 +223,69 @@ The following preprocessing activities were performed:
 * ETL Development
 * Data Transformation
 * Data Modeling
+* Power BI Dashboard Development
 * DAX
-* Power BI
+* SQL
 * Business Intelligence
 * Risk Analytics
 * Fraud Analytics
-* Dashboard Design
-* Data Visualization
 * Financial Analytics
+* Data Visualization
 
 ---
 
-## Project Walkthrough Video
+## Project Resources
 
-A complete end-to-end video explanation of the project is available below:
+### Raw Datasets
 
-Project video Explaination:
+https://drive.google.com/drive/folders/1YEuSlmxYqXPfgAaXYVlvV3lQsgT6MsyW?usp=sharing
+
+### Power BI Dashboard (.pbix)
+
+https://drive.google.com/file/d/1Xm4WAe_6Az-Lc_cw54G-MY-Kw0VBamah/view?usp=sharing
+
+### Full Project Video Explanation
+
 https://drive.google.com/file/d/1oHtn2Gjee2R8x8aXHxzFksoEcHHqWFFj/view?usp=sharing
 
 The video covers:
 
-* Business Problem
+* Project Overview
 * Data Collection
 * ETL Process
 * Data Cleaning
 * Data Modeling
 * DAX Measures
 * Dashboard Development
-* AI Risk Insights
+* AI Insights
 * Fraud Analytics
 * Business Recommendations
 
 ---
 
-## Dashboard Screenshots
+## Contact
 
-This repository includes screenshots and visualizations from:
+Bulbul Singh
 
-* Executive Overview
-* Credit Exposure Analysis
-* Loan Performance & Repayment Analysis
-* Fraud Intelligence & Portfolio Summary
-* AI Risk Insights
-* Contract Type Deep Dive
-* Executive Insights & Recommendations
+LinkedIn:
 
----
-
-## Contact Information
-
-### Bulbul Singh
-
-LinkedIn
 https://www.linkedin.com/in/bulbul-singh-77b3a6201/
 
-Email
+Email:
+
 [singhbulbul485@gmail.com](mailto:singhbulbul485@gmail.com)
 
 ---
 
-##  Open To Opportunities
+## Open To Opportunities
 
 I am actively seeking opportunities in:
 
-* Data Analytics
-* Business Analytics
-* Power BI Development
-* Business Intelligence
+* Data Analyst
+* Business Analyst
+* Power BI Developer
+* Business Intelligence Analyst
 
-If you find this project interesting, feel free to connect with me on LinkedIn or reach out via email.
+Feel free to connect with me on LinkedIn or reach out via email.
 
 If you found this project valuable, please consider giving the repository a star.
